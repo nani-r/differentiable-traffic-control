@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+
+        <flow id="f_EB" begin="0.00" from="-E9" to="-E8" number="1000" period="3.00"/>
+        <flow id="f_WB" begin="0.00" from="E8" to="-E6" number="1000" period="3.00"/>
+        <flow id="f_SB" begin="0.00" from="-E6" to="-E7" number="1000" period="3.00"/>
+        <flow id="f_NB" begin="0.00" from="E7" to="E6" number="1000" period="3.00"/>
+        <personFlow id="pf_4way" begin="0.00" departPos="random" color="blue" end="3600.00" period="30.00">
+            <personTrip from="-E8" to="-E9"/>
+        </personFlow>
+    
+</routes>
